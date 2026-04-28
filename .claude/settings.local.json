@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:reqres.in)",
+      "Bash(dir D:/Abhijna/ReqresAPI)",
+      "Bash(npx playwright *)"
+    ]
+  }
+}
